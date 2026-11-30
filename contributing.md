@@ -26,7 +26,7 @@
 
 <!-- Button 1 -->
 <div align="center">
-  <a href="https://share.google/KAgk9CWHm4Lgk9mKt">
+  <a href="https://share.google/zrnByWDImWZ0DlFoA">
     <img src="https://img.shields.io/badge/📖%20OPEN%20THE%20GUIDE-1B5E20?style=for-the-badge&logo=google&labelColor=263238&color=AED581" alt="Open the Guide" />
   </a>
 </div>
@@ -207,7 +207,7 @@ Tag a release and use `uses: you/action@v1`.
 
 <!-- Button 2 -->
 <div align="center">
-  <a href="https://share.google/KAgk9CWHm4Lgk9mKt">
+  <a href="https://share.google/zrnByWDImWZ0DlFoA">
     <img src="https://img.shields.io/badge/🚀%20START%20THE%20GUIDE-1B5E20?style=for-the-badge&logo=google&labelColor=263238&color=AED581" alt="Start the Guide" />
   </a>
 </div>
@@ -328,7 +328,7 @@ Yes — starts from scaffold.
 
 <!-- Button 3 -->
 <div align="center">
-  <a href="https://share.google/KAgk9CWHm4Lgk9mKt">
+  <a href="https://share.google/zrnByWDImWZ0DlFoA">
     <img src="https://img.shields.io/badge/⬇️%20OPEN%20THE%20GUIDE-1B5E20?style=for-the-badge&logo=google&labelColor=263238&color=AED581" alt="Open the Guide" />
   </a>
 </div>
